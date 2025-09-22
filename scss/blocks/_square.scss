@@ -1,0 +1,123 @@
+.square {
+  margin-bottom: 120px;
+  @include vp-1023 {
+    margin-bottom: 80px;
+  }
+  @include vp-767 {
+    margin-bottom: 60px;
+  }
+  &__wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 85px;
+    position: relative; // Для возможного абсолютного позиционирования
+    @include vp-1023 {
+      gap: 44px;
+    }
+    @include vp-767 {
+      gap: 0px;
+    }
+  }
+
+  &__small-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center; // Центрируем содержимое блока
+    gap: 30px;
+    @include vp-1023 {
+      gap: 20px;
+    }
+  }
+
+  &__small-number {
+    margin: 0;
+    font-family: "Tenor Sans";
+    font-weight: 400;
+    font-size: 140px;
+    line-height: 100px;
+    text-align: center;
+
+    letter-spacing: -0.04em;
+    text-transform: uppercase;
+    color: #c49a6c;
+    position: relative; // Для точного позиционирования
+    display: inline-block; // Чтобы ширина соответствовала содержимому
+    @include vp-1023 {
+      font-size: 90px;
+      line-height: 70px;
+    }
+    @include vp-767 {
+      font-size: 70px;
+      line-height: 50px;
+    }
+  }
+
+  &__arrow {
+    // Для точного выравнивания можно использовать transform
+    transform: translateY(-186%); // Сдвигаем стрелки на половину высоты цифры
+    @media (max-width: 518px) {
+      display: none;
+    }
+    @include vp-1023 {
+      transform: translateY(-127%);
+    }
+  }
+
+  &__small-place {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+    /* identical to box height, or 144% */
+
+    color: #ffffff;
+
+    display: flex;
+    text-align: center;
+    @include vp-1023 {
+      font-size: 14px;
+      line-height: 20px;
+      flex-wrap: nowrap;
+      width: 143px;
+    }
+  }
+  &__small-text-wrap {
+    display: flex;
+    gap: 15px;
+    align-items: flex-end;
+    @include vp-1023 {
+      align-items: center;
+    }
+    @include vp-767 {
+      align-items: flex-end;
+      padding: 0;
+    }
+  }
+  &__small-let {
+    font-family: "Tenor Sans";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 34px;
+    line-height: 31px;
+    /* identical to box height, or 129% */
+    text-align: center;
+    text-transform: uppercase;
+    color: #c49a6c;
+
+    @include vp-1023 {
+      font-size: 14px;
+      line-height: 18px;
+      padding: 0 0 10px;
+    }
+    @include vp-767 {
+      padding: 0;
+    }
+  }
+  &__arrow--mobile {
+    display: none;
+    @media (max-width: 518px) {
+      display: block;
+      transform: translateY(-186%);
+    }
+  }
+}

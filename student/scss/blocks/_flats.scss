@@ -1,0 +1,206 @@
+.flats {
+  &__wrap {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 120px;
+    @include vp-1023 {
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 80px;
+    }
+    @include vp-767 {
+      margin-bottom: 60px;
+    }
+  }
+  &__text {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-top: 202px;
+    max-width: 485px;
+    @include vp-1023 {
+      padding-top: 0px;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 40px;
+      gap: 20px;
+    }
+    @include vp-767 {
+      gap: 20px;
+    }
+  }
+  &__name {
+    margin: 0;
+    font-family: "Tenor Sans";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 34px;
+    line-height: 44px;
+    /* or 129% */
+    letter-spacing: -0.08em;
+    text-transform: uppercase;
+
+    color: #c49a6c;
+    @include vp-1023 {
+      font-size: 24px;
+      line-height: 30px;
+      max-width: 340px;
+      text-align: center;
+    }
+
+    @include vp-767 {
+      font-size: 20px;
+      line-height: 24px;
+      max-width: 295px;
+    }
+  }
+  &__discription {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+    /* or 144% */
+
+    color: #ffffff;
+    margin: 0 0 10px;
+    @include vp-1023 {
+      font-size: 14px;
+      line-height: 20px;
+      max-width: 340px;
+      text-align: center;
+      margin: 0 0 -3px;
+    }
+    @include vp-767 {
+      max-width: 295px;
+    }
+  }
+  &__btn {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+    padding: 17px;
+    color: #c49a6c;
+    border: 1px solid rgba(196, 154, 108, 1);
+    width: 220px;
+    text-align: center;
+    border-top-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    @include vp-1023 {
+      font-size: 14px;
+      line-height: 20px;
+      width: 180px;
+      padding: 14px;
+    }
+  }
+  &__btn:hover {
+    background: rgba(196, 154, 108, 1);
+    color: rgba(57, 4, 23, 1);
+  }
+  &__btn:focus {
+    background: rgba(196, 154, 108, 1);
+    color: rgba(57, 4, 23, 1);
+  }
+  &__split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    @include vp-767 {
+      grid-template-columns: 160px 160px;
+    }
+  }
+  &__card {
+    border: 1px solid rgba(196, 154, 108, 1);
+    display: flex;
+    gap: 40px;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+    padding: 0 70px;
+    justify-content: center;
+    border-top-right-radius: 600px;
+    border-top-left-radius: 600px;
+    border-bottom: none;
+
+    @media (max-width: 1184px) {
+      padding: 0 30px;
+    }
+    @include vp-1023 {
+      padding: 0 35px;
+      gap: 20px;
+    }
+    @include vp-767 {
+      padding: 0 10px;
+      gap: 20px;
+    }
+  }
+  &__number {
+    font-family: "Tenor Sans";
+    font-weight: 400;
+    font-size: 140px;
+    line-height: 100px;
+    margin: 0;
+    text-align: center;
+    letter-spacing: -0.04em;
+    text-transform: uppercase;
+
+    color: #c49a6c;
+    @include vp-1023 {
+      font-size: 90px;
+      line-height: 70px;
+    }
+    @include vp-767 {
+      font-size: 70px;
+      line-height: 50px;
+    }
+  }
+  &__variant {
+    font-family: "Tenor Sans";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 26px;
+    margin: 0;
+    text-align: center;
+    letter-spacing: -0.08em;
+    text-transform: uppercase;
+    max-width: 260px;
+    color: #c49a6c;
+    @include vp-1023 {
+      font-size: 14px;
+      line-height: 18px;
+      max-width: 160px;
+    }
+  }
+
+  &__img {
+    border-bottom-left-radius: 600px;
+    border-bottom-right-radius: 600px;
+    width: 100%;
+    max-width: 400px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+
+    @include vp-1023 {
+      max-width: 230px;
+    }
+
+    @include vp-767 {
+      max-width: 160px;
+    }
+  }
+  &__picture {
+    width: 100%;
+    min-height: 500px;
+    object-fit: cover;
+    z-index: 1;
+    @include vp-1023 {
+      min-height: 280px;
+    }
+    @include vp-767 {
+      min-height: 200px;
+    }
+  }
+}
+picture {
+  width: 100%;
+}

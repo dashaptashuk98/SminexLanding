@@ -1,0 +1,148 @@
+.building {
+  margin-bottom: 120px;
+
+  @include vp-1023 {
+    margin-bottom: 80px;
+  }
+  @include vp-767 {
+    margin-bottom: 60px;
+  }
+  &__wrap {
+    display: flex;
+    gap: 84px;
+
+    @include vp-1023 {
+      gap: 19px;
+    }
+
+    @include vp-767 {
+    }
+  }
+  &__part {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    @include vp-1023 {
+      gap: 20px;
+    }
+  }
+  &__part--last {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    @include vp-767 {
+      display: none;
+    }
+  }
+  &__picture {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  &__text {
+    margin: 0;
+    font-family: "Tenor Sans";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 34px;
+    line-height: 44px;
+    letter-spacing: -0.08em;
+    text-transform: uppercase;
+    max-width: 400px;
+    color: #c49a6c;
+
+    @include vp-1023 {
+      font-size: 24px;
+      line-height: 30px;
+      text-align: left;
+
+      max-width: 230px;
+    }
+    @include vp-767 {
+      font-size: 20px;
+      line-height: 24px;
+      text-align: center;
+    }
+  }
+  &__img {
+    border-bottom-left-radius: 600px;
+    border-bottom-right-radius: 600px;
+    @include vp-1023 {
+      min-height: 410px;
+    }
+    @include vp-767 {
+      min-height: 285px;
+    }
+  }
+  &__img--top {
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+    border-top-right-radius: 600px;
+    border-top-left-radius: 600px;
+  }
+  &__text-small {
+    margin: 0;
+    padding-top: 18px;
+    max-width: 400px;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+
+    color: #ffffff;
+
+    @include vp-1023 {
+      display: block;
+      font-size: 14px;
+      line-height: 20px;
+      text-align: left;
+      max-width: 230px;
+      padding-top: 0px;
+    }
+    @include vp-767 {
+      max-width: 295px;
+      text-align: center;
+    }
+  }
+
+  &__top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+    @include vp-1023 {
+      margin-bottom: 20px;
+      align-items: center;
+    }
+    @include vp-767 {
+      flex-direction: column;
+      gap: 15px;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+  }
+  &__label {
+    font-family: "Tenor Sans";
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 26px;
+    text-align: center;
+    letter-spacing: -0.08em;
+    text-transform: uppercase;
+    max-width: 400px;
+    color: #c49a6c;
+    @include vp-1023 {
+      font-size: 14px;
+      line-height: 18px;
+      max-width: 230px;
+    }
+
+    @include vp-767 {
+      font-size: 12px;
+      line-height: 16px;
+      max-width: 160px;
+    }
+  }
+}
